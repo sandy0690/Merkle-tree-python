@@ -68,3 +68,7 @@ The code also checks:
 - A single transaction
 - An empty transaction list
 - An odd number of transactions
+
+## Author
+
+Sandarbh Mishra
